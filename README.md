@@ -1,100 +1,35 @@
+# Hi, I am Gopal Kholade
 
-###
+AI/ML Engineer and Data Analyst based in Pune, India (`2` years of experience building Python, SQL, and Excel ETL workflows, anomaly checks, and Tableau dashboards, alongside end-to-end ML, Analytics, and Agentic AI systems).
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Gopalkholade.Gopalkholade&"  />
-</div>
+- Portfolio: [gopalkholade.github.io](https://gopalkholade.github.io)
+- LinkedIn: [linkedin.com/in/gopalkholade](https://www.linkedin.com/in/gopalkholade)
+- Tableau Public: [public.tableau.com/app/profile/gopal.kholade](https://public.tableau.com/app/profile/gopal.kholade)
+- Email: `kholadegopal12@gmail.com`
 
-###
+---
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gopalkholade/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://discord.com/channels/@gopalkholade" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="mailto:kholadegopal12@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-  <a href="https://www.instagram.com/gopal_kholade/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://stackoverflow.com/users/19406238/gopalkholade" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Stackoverflow&logo=stackoverflow&label=&color=FE7A16&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="stackoverflow logo"  />
-  </a>
-</div>
+## Featured Systems
 
-###
+### Agentic AI & Applied ML
+- **[MCP + Text2SQL Analytics Agent](https://github.com/Gopalkholade/MCP-Text2SQL-Analytics-Agent)** (`Python`, `MCP`, `LangGraph`, `DuckDB`, `PostgreSQL`, `SQLGlot`, `Langfuse`)
+  Read-only natural-language analytics agent combining Model Context Protocol, RAG schema-linking, and **SQLGlot** AST security checks to block unsafe DML/DDL queries while generating validated SQL, Vega-Lite/Plotly chart specs, and offline LLM eval benchmarks (runs locally via Ollama or on AWS/Azure via HCL).
+- **[Multimodal Financial & Document Reconciliation Engine](https://github.com/Gopalkholade/Multimodal-Financial---Document-Reconciliation-Engine)** (`FastAPI`, `LangGraph`, `PostgreSQL/pgvector`, `Next.js 15`, `TypeScript`, `Docker`)
+  Auditable invoice, receipt, and ledger reconciliation engine with two-stage fuzzy + deterministic matching, strict `Decimal` math guardrails, durable LangGraph human-in-the-loop interrupts, and a spatial bounding-box review workbench.
+- **[Agentic Career & Resume Intelligence](https://github.com/Gopalkholade/Agentic-Career-Resume-Intelligence)** (`LangGraph`, `Hybrid RAG`, `FastAPI`, `QLoRA`, `Next.js 16`, `MLflow`)
+  Four-stage stateful LangGraph pipeline (`JobRequirementExtractor -> SkillGapSemanticMatcher -> TailoredResumeCoverLetterGenerator -> HumanInTheLoopApproval`) with BM25 + dense RRF `CandidateFact` grounding, Langfuse tracing, and `Qwen2.5-3B-Instruct` QLoRA evaluation scripts.
 
-<h1 align="center">hey there 👋</h1>
+### Data Engineering, Analytics & Experimentation
+- **[Modern ELT & Dimensional Modeling Pipeline](https://github.com/Gopalkholade/Modern-ELT-Dimensional-Modeling-Pipeline)** (`Apache Airflow`, `Snowflake`, `dbt Core`, `Power BI DAX/RLS`, `GitHub Actions`)
+  Incremental Airflow CDC ingestion into Snowflake with watermarking and lookback buffers, dbt Core Kimball star schema with SCD Type 2 history, staging contracts, ephemeral PR schema CI gates (`sqlfluff`, `dbt build`), and Power BI `_Measures` / RLS definitions.
+- **[End-to-End Customer Churn, Experimentation & Uplift Platform](https://github.com/Gopalkholade/Customer-Churn-Experimentation-Uplift)** (`PySpark`, `CatBoost`, `LightGBM`, `DuckDB`, `SHAP`, `MLflow`, `FastAPI`)
+  Processed **20.69M REES46 events** into SHA-256 Parquet with 52 point-in-time PySpark features (leakage unit-tested), CatBoost (`0.9567` PR-AUC, `0.8051` ROC-AUC), DuckDB cohort/funnel SQL (`2.49%` conversion), CUPED variance reduction (`-75.8%`), and T-learner uplift (`0.942` Qini).
+- **[Autobot Job Monitor](https://github.com/Gopalkholade/autobotjob-main)** (`Python`, `ATS APIs`, `Telegram Bot API`)
+  Automated role discovery pipeline tracking public ATS portals, filtering for India and remote AI/ML/Data openings, deduplicating postings, and routing structured alerts via Telegram.
 
-###
+---
 
-<h3 align="left">👩‍💻  About Me</h3>
+## Core Stack
 
-###
-
-<p align="left">Hello! I am Gopal Kholade a results-driven Data Scientist with hands-on experience across various domains, primarily in finance and business. My passion lies in turning data into actionable insights. I hold an engineering degree from 🏛️Anuradha Engineering College, Chikhli, affiliated with SGBAU, where I graduated with a CGPA of 8.89. My journey includes completing a comprehensive Data Science and Machine Learning program through GeekforGeeks.<br><br>Over the past year, I’ve honed my skills and knowledge, successfully implementing machine learning models to solve real-world problems in the industry. My proficiency extends to ✨Python, Excel, SQL, BI Tools (Tableau and Power BI), and Deep Learning (TensorFlow and PyTorch). I’m confident that my expertise can significantly benefit your organization.<br><br>Feel free to explore my GitHub repositories to learn more about my work. If you have any suggestions, I’m open to feedback!😊</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/heroku/heroku-original.svg" height="40" alt="heroku logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original.svg" height="40" alt="bitbucket logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" height="40" alt="rstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-</div>
-
-###
+- **AI / ML & Serving:** Python, PyTorch, Scikit-Learn, CatBoost, LightGBM, XGBoost, SHAP, Hugging Face (`transformers`, `peft`, `trl`, `bitsandbytes`), LangGraph, MCP, Hybrid RAG (`pgvector`, BM25), FastAPI, Docker, MLflow, Langfuse
+- **Data, Warehousing & BI:** SQL (PostgreSQL, DuckDB, Snowflake, MySQL), PySpark, Apache Airflow, dbt Core, Power BI (DAX, RLS), Tableau, Excel (`XLOOKUP`, Pivot Tables), A/B Testing & CUPED
