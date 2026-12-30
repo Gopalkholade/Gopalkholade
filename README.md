@@ -16,8 +16,7 @@
 ```yaml
 role: AI/ML Engineer & Data Analyst
 location: Pune, Maharashtra, India
-experience: Data Research Analyst @ OnDirect Marketing Services (Dec 2024 - Nov 2026)
-work_note: "Cleaned & validated multi-source B2B datasets up to 800k records + Tableau KPI reporting"
+focus: "2 yrs Python, SQL & BI analytics | Guardrailed AI Agents, ML & ELT Pipelines"
 design_rule: "Let LLMs propose extractions; let deterministic Python & SQL guard the state."
 ```
 
